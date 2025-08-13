@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+flask
+requests
+python-dotenv
+PyPDF2
+pandas
+gliner
+transformers
+sentence-transformers
+torch

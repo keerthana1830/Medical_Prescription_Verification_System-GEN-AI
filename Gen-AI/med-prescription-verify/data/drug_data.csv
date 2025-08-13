@@ -1,0 +1,57 @@
+drug,min_age,max_dosage_mg
+Amoxicillin,1,500
+Ibuprofen,12,400
+Paracetamol,0,1000
+Aspirin,16,500
+Metformin,10,2000
+Atorvastatin,18,80
+Lisinopril,18,40
+Simvastatin,18,80
+Omeprazole,1,40
+Ranitidine,1,300
+Furosemide,1,80
+Hydrochlorothiazide,6,50
+Gabapentin,12,3600
+Levothyroxine,0,200
+Warfarin,18,10
+Clopidogrel,18,75
+Prednisone,0,60
+Fluoxetine,12,80
+Sertraline,12,200
+Citalopram,12,40
+Alprazolam,18,4
+Zolpidem,18,10
+Tamsulosin,18,0.8
+Sildenafil,18,100
+Metoprolol,18,400
+Propranolol,18,320
+Amiodarone,18,400
+Allopurinol,6,800
+Azithromycin,6,500
+Clarithromycin,6,500
+Ceftriaxone,0,2000
+Clindamycin,6,1800
+Lithium,12,900
+Rifampin,18,600
+Linezolid,18,1200
+Tramadol,12,400
+Acetaminophen,0,1000
+Carbamazepine,12,1200
+Cholestyramine,0,24
+Diazepam,18,40
+Fluvoxamine,12,300
+Nitroglycerin,18,0.6
+Glyburide,18,20
+Calcium Supplements,0,2000
+Potassium Supplements,0,99
+Iron Supplements,0,60
+Contrast Dye,0,0
+NSAIDs,12,800
+Oral Contraceptives,18,0.03
+Grapefruit Juice,0,0
+Aminoglycosides,0,1000
+Amoxicillin-Clavulanate,1,875
+Azathioprine,12,150
+Pantoprazole,1,40
+Fluconazole,12,800
+Verapamil,18,480

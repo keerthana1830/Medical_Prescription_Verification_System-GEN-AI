@@ -1,0 +1,53 @@
+drug1,drug2,severity,description,alternative
+Amoxicillin,Ibuprofen,Moderate,Can increase risk of stomach upset.,Paracetamol
+Ibuprofen,Aspirin,High,Increases risk of bleeding.,Acetaminophen
+Paracetamol,Amoxicillin,Low,No major risks.,None
+Metformin,Glyburide,High,Can cause severe low blood sugar.,Insulin dose adjustment
+Lisinopril,Potassium Supplements,High,May cause high potassium levels.,Adjust potassium intake
+Warfarin,Vitamin K,High,Can reduce anticoagulant effect.,Monitor INR carefully
+Atorvastatin,Clarithromycin,High,Increases risk of muscle damage.,Use Azithromycin instead
+Simvastatin,Amiodarone,High,Increases risk of rhabdomyolysis.,Consider Rosuvastatin
+Furosemide,Digoxin,Moderate,May increase risk of digoxin toxicity.,Monitor digoxin levels
+Hydrochlorothiazide,Lithium,High,Can increase lithium levels.,Adjust lithium dose
+Amlodipine,Simvastatin,Moderate,May increase statin levels.,Use Rosuvastatin
+Prednisone,Fluconazole,Moderate,May increase steroid levels.,Monitor therapy
+Omeprazole,Clopidogrel,High,Reduces clopidogrel effectiveness.,Use Pantoprazole
+Citalopram,Tramadol,High,May increase risk of serotonin syndrome.,Monitor closely
+Sertraline,NSAIDs,Moderate,Increases risk of bleeding.,Use acetaminophen
+Gabapentin,Antacids,Low,May reduce gabapentin absorption.,Take gabapentin separately
+Levothyroxine,Calcium Supplements,Moderate,Reduces thyroid hormone absorption.,Separate administration by 4 hours
+Insulin,Propranolol,Moderate,Can mask hypoglycemia symptoms.,Monitor glucose closely
+Metoprolol,Verapamil,High,May cause severe low heart rate.,Avoid combination
+Clindamycin,Oral Contraceptives,Low,May reduce contraceptive effectiveness.,Use additional contraception
+Ceftriaxone,Calcium,High,Risk of precipitate formation.,Avoid co-administration
+Ranitidine,Ketoconazole,Moderate,Reduces absorption of ketoconazole.,Take ketoconazole separately
+Digoxin,Amiodarone,High,Can increase digoxin toxicity.,Monitor digoxin closely
+Theophylline,Ciprofloxacin,High,May increase theophylline levels.,Monitor levels
+Alprazolam,Fluvoxamine,High,Increases benzodiazepine effects.,Adjust alprazolam dose
+Zolpidem,Fluvoxamine,Moderate,Increases sedative effect.,Consider alternative sedative
+Hydrochlorothiazide,Warfarin,Moderate,May alter anticoagulation.,Monitor INR
+Losartan,NSAIDs,Moderate,Can reduce antihypertensive effect.,Consider alternative pain reliever
+Methotrexate,NSAIDs,High,Increases risk of toxicity.,Avoid combination
+Amiodarone,Digoxin,High,Can increase digoxin levels.,Monitor digoxin
+Propranolol,Clonidine,High,Severe low heart rate or blood pressure.,Avoid combination
+Sildenafil,Nitroglycerin,High,Can cause dangerous low blood pressure.,Avoid combination
+Rifampin,Oral Contraceptives,High,Reduces contraceptive effectiveness.,Use backup contraception
+Levothyroxine,Iron Supplements,Moderate,Reduces thyroid hormone absorption.,Separate doses by 4 hours
+Warfarin,Amoxicillin,Moderate,Can alter anticoagulation.,Monitor INR
+Ibuprofen,Lisinopril,High,May reduce antihypertensive effect.,Consider acetaminophen
+Paroxetine,Tramadol,High,Increases risk of serotonin syndrome.,Monitor closely
+Citalopram,Linezolid,High,May cause serotonin syndrome.,Avoid combination
+Tamsulosin,Sildenafil,Moderate,May cause low blood pressure.,Monitor patient
+Clopidogrel,Omeprazole,High,Reduces antiplatelet effect.,Use Pantoprazole
+Metformin,Contrast Dye,High,Can increase risk of lactic acidosis.,Temporarily withhold metformin
+Furosemide,Aminoglycosides,High,Increases risk of kidney damage.,Monitor renal function
+Amlodipine,Grapefruit Juice,Moderate,Can increase drug levels.,Avoid grapefruit
+Simvastatin,Grapefruit Juice,High,Increases risk of muscle toxicity.,Avoid grapefruit
+Azithromycin,Warfarin,Moderate,May increase anticoagulant effect.,Monitor INR
+Fluoxetine,Triptans,High,Increases risk of serotonin syndrome.,Monitor closely
+Risperidone,Carbamazepine,High,May reduce risperidone levels.,Adjust dose
+Levothyroxine,Cholestyramine,High,Reduces absorption.,Separate doses
+Allopurinol,Azathioprine,High,Increases risk of bone marrow suppression.,Avoid combination
+Metoprolol,Insulin,Moderate,Can mask hypoglycemia.,Monitor blood sugar
+Amoxicillin,Warfarin,Moderate,May alter anticoagulant effect.,Monitor INR
+Ibuprofen,Methotrexate,High,Can increase toxicity.,Avoid combination
